@@ -1,0 +1,7 @@
+langchain 
+langraph
+FAISS
+chromadb
+openai
+Ollama
+python-dotenv
